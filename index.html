@@ -215,6 +215,10 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
 .photo-toggle-bar{display:flex;justify-content:center;margin-top:28px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);background:var(--deep);color:#fffdf9;border:1px solid rgba(244,203,126,.35);padding:10px 18px;border-radius:999px;font-size:13px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:99;box-shadow:0 10px 26px rgba(15,76,92,.28)}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.back-top-float{position:fixed;right:18px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:auto;height:44px;padding:0 15px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;gap:5px;border:1.5px solid rgba(244,203,126,.7);background:linear-gradient(135deg,#0f4c5c,#16697a);color:#fffdf9;font:inherit;font-size:13px;font-weight:650;letter-spacing:.4px;box-shadow:0 10px 26px rgba(8,36,46,.32);cursor:pointer;z-index:40;opacity:0;pointer-events:none;transform:translateY(12px) scale(.94);transition:opacity .24s var(--ease-out),transform .24s var(--ease-out),box-shadow .2s}
+.back-top-float.show{opacity:1;pointer-events:auto;transform:translateY(0) scale(1)}
+.back-top-float:hover{box-shadow:0 14px 30px rgba(8,36,46,.42);transform:translateY(-2px)}
+.back-top-float:active{transform:scale(.95)}
 .has-motion .reveal{opacity:0;transform:translateY(36px) scale(.97);transition:opacity .72s var(--ease-out),transform .72s var(--ease-out)}
 .has-motion .reveal.is-visible{opacity:1;transform:translateY(0) scale(1)}
 
@@ -591,7 +595,7 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
 </div>
 </div></section>
 </main><footer><div class="wrap footer-grid"><div><b class="footer-brand">THE YUNNAN JOURNAL</b><span>2027春节云南亲子自驾 · 同伴共享路书</span></div><p class="footer-note">为 6 位成人、4 名 3—7 岁儿童与 3 辆车规划（全部时间为北京时间）。航班、酒店、果园、餐馆与活动均未预订，春节价格和营业情况请下单前核实。地图为原创方位示意，实际驾驶请使用实时导航。</p><a class="footer-top" href="#top">回到封面 ↑</a></div></footer>
-<a class="back-top-float" href="#top" aria-label="回到页面顶部">↑</a>
+<button type="button" class="back-top-float" id="backTopBtn" aria-label="一键返回顶部"><span aria-hidden="true">↑</span><span>顶部</span></button>
 <dialog id="viewer" class="lightbox" aria-labelledby="viewerTitle">
   <div class="viewer-top">
     <strong id="viewerTitle">图片预览</strong>
@@ -1084,7 +1088,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',
 }));
 
 /* Scroll: back-top, nav progress bar & layered cover parallax */
-const backTop=document.querySelector('.back-top-float');
+const backTop=document.getElementById('backTopBtn');
+backTop?.addEventListener('click',()=>{window.scrollTo({top:0,behavior:prefersReducedMotion?'auto':'smooth'});});
 const navProgress=document.getElementById('navProgress');
 const coverHero=document.querySelector('.cover-hero');
 const coverStory=document.querySelector('.cover-story');
@@ -1092,7 +1097,7 @@ let scrollTicking=false;
 function onScrollFrame(){
   scrollTicking=false;
   const y=window.scrollY;
-  if(backTop&&coverHero)backTop.classList.toggle('show',y>coverHero.offsetHeight);
+  if(backTop)backTop.classList.toggle('show',y>320);
   if(navProgress){
     const maxScroll=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);
     navProgress.style.transform='scaleX('+Math.min(1,Math.max(0,y/maxScroll)).toFixed(4)+')';
