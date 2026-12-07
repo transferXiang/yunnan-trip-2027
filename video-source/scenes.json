@@ -1,0 +1,150 @@
+[
+  {
+    "id": "cover",
+    "start": 0,
+    "duration": 7,
+    "photo": "lake-south.jpg",
+    "date": "2027 / 02.05—02.13",
+    "title": "云南，过个慢年",
+    "subtitle": "9天8晚 · 6大4小 · 3辆车",
+    "lines": [
+      "把年夜饭留在武汉",
+      "把慢时光交给云南"
+    ],
+    "tag": "正向环游 · 90秒看懂",
+    "credit": "抚仙湖南岸 · 开阔湖面N509FZ ·  · CC BY-SA 4.0 · 2020-01-21摄"
+  },
+  {
+    "id": "route",
+    "start": 7,
+    "duration": 10,
+    "date": "THE SOUTHEAST YUNNAN LOOP",
+    "title": "顺着湖光，绕一圈",
+    "subtitle": "先湖后城，最后回到昆明",
+    "lines": [
+      "抚仙湖2晚 · 建水2晚 · 弥勒2晚",
+      "蒙自午餐中转，碧色寨可选"
+    ],
+    "tag": "方位示意 · 非道路导航"
+  },
+  {
+    "id": "arrival",
+    "start": 17,
+    "duration": 10,
+    "photo": "museum.jpg",
+    "date": "D1—D2 / 2月5—6日",
+    "title": "年夜饭后出发",
+    "subtitle": "武汉飞昆明 · 首晚住机场附近",
+    "lines": [
+      "6日上午补觉、取车去抚仙湖",
+      "下午只安排化石博物馆"
+    ],
+    "tag": "去程航班待确认 · 湖区第1晚",
+    "credit": "澄江化石地世界自然遗产博物馆STW932 ·  · CC BY-SA 4.0 · 2022-08-16摄"
+  },
+  {
+    "id": "lake",
+    "start": 27,
+    "duration": 9,
+    "photo": "lake-dec2.jpg",
+    "date": "D3 / 2月7日",
+    "title": "抚仙湖，慢慢绕一圈",
+    "subtitle": "北岸 → 西岸 → 南岸 → 东岸",
+    "lines": [
+      "明星鱼洞皮划艇，按年龄与风浪决定",
+      "3岁默认岸上陪伴；傍晚回原酒店"
+    ],
+    "tag": "湖区第2晚 · 少停靠，不赶路",
+    "credit": "抚仙湖 · 十二月的蓝色湖湾Yumeto ·  · CC BY-SA 4.0 · 2025-12-16摄"
+  },
+  {
+    "id": "berries",
+    "start": 36,
+    "duration": 9,
+    "photo": "lake-dec1.jpg",
+    "date": "D4 / 2月8日",
+    "title": "玩沙采蓝莓，再南下",
+    "subtitle": "月亮湾 → 已确认果园 → 建水",
+    "lines": [
+      "退房装车后活动，接驳留足余量",
+      "午后去建水，晚上汽锅鸡与烤豆腐"
+    ],
+    "tag": "果园需先确认散客接待 · 建水第1晚",
+    "credit": "抚仙湖 · 十二月的湖岸草色Yumeto ·  · CC BY-SA 4.0 · 2025-12-16摄"
+  },
+  {
+    "id": "jianshui",
+    "start": 45,
+    "duration": 8,
+    "photo": "zhu-garden.jpg",
+    "date": "D5 / 2月9日",
+    "title": "建水，留一日慢逛",
+    "subtitle": "院落二选一 · 古城散步 · 好好吃饭",
+    "lines": [
+      "朱家花园或学政考棚，只选一处",
+      "午休保留；双龙桥看体力再决定"
+    ],
+    "tag": "建水第2晚 · 原酒店连住",
+    "credit": "建水朱家花园 · 庭院David Stanley from Nanaimo, Canada ·  · CC BY 2.0 · 2019-04-29摄"
+  },
+  {
+    "id": "transfer",
+    "start": 53,
+    "duration": 9,
+    "photo": "bisezhai.jpg",
+    "date": "D6 / 2月10日",
+    "title": "去弥勒，途中有选择",
+    "subtitle": "建水 → 蒙自午餐 → 弥勒",
+    "lines": [
+      "想吃过桥米线，就经蒙自中转",
+      "碧色寨可跳过；也可直接去弥勒"
+    ],
+    "tag": "照片为可选碧色寨 · 弥勒第1晚",
+    "credit": "碧色寨车站 · 可选停靠Zhangmoon618 ·  · CC BY-SA 4.0 · 2017-05-31摄"
+  },
+  {
+    "id": "mile",
+    "start": 62,
+    "duration": 8,
+    "photo": "dongfeng2.jpg",
+    "date": "D7 / 2月11日",
+    "title": "红砖秘境，半日就好",
+    "subtitle": "东风韵核心区 · 下午慢下来",
+    "lines": [
+      "中午回原酒店休息，湖泉散步二选一",
+      "温泉自选；尝尝卤鸡米线与滇菜"
+    ],
+    "tag": "弥勒第2晚 · 原酒店连住",
+    "credit": "东风韵 · 万花筒建筑群Ping an Chang ·  · CC BY-SA 4.0 · 2019-12-19摄"
+  },
+  {
+    "id": "gulls",
+    "start": 70,
+    "duration": 11,
+    "photo": "gulls.jpg",
+    "date": "D8—D9 / 2月12—13日",
+    "title": "先看海鸥，再回家",
+    "subtitle": "12日回昆明 · 下午优先海埂观鸥",
+    "lines": [
+      "13日晨间仅作备选，须服从实际航班",
+      "三车还车与接驳预留45—60分钟"
+    ],
+    "tag": "末晚住海埂或按航班改机场片区",
+    "credit": "滇池海埂大坝 · 冬季海鸥N509FZ ·  · CC BY-SA 4.0 · 2018-02-13摄"
+  },
+  {
+    "id": "outro",
+    "start": 81,
+    "duration": 9,
+    "photo": "lake-sunset.jpg",
+    "date": "TRAVEL SLOW, REMEMBER MORE",
+    "title": "一起走，慢一点",
+    "subtitle": "每天有重点，也有午睡和临时起意",
+    "lines": [
+      "每家每晚住宿目标：400—500元",
+      "机酒、果园、活动均需预订确认"
+    ],
+    "tag": "完整路书、餐馆与最新预算见网页",
+    "credit": "抚仙湖 · 暮色与夕阳N509FZ ·  · CC BY-SA 4.0 · 2021-03-18摄"
+  }
+]

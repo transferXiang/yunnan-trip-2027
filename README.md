@@ -48,3 +48,9 @@
 - `PHOTO_CREDITS.md`：照片来源与许可。
 
 已发布：https://transferxiang.github.io/yunnan-trip-2027/ 。后续修改本目录并推送 `main` 后，GitHub Pages 会自动更新。
+
+## 90秒视频路书
+
+网页已加入原生 MP4 播放器，使用 `controls`、`playsinline`、`preload="none"`；支持手机内联播放、全屏和下载，无需服务器播放器或第三方登录。视频文件与封面位于 `assets/video/`，上传 GitHub Pages 时需一起保留。
+
+视频为90秒1080×1920竖屏、实景照片、环线示意、柔和转场、大字字幕及原创轻音乐。可编辑 HyperFrames 源码位于 `video-source/`；图片来源与许可见 `assets/video/VIDEO_CREDITS.md`。
