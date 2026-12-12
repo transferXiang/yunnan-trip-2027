@@ -165,3 +165,9 @@
 - 修改：等比例缩小、JPEG压缩；页面缩略图使用响应式裁切，点开可查看完整图像。
 
 地图为原创方位示意，不按比例，不是真实道路导航。上述许可适用于对应照片，不自动覆盖全站其他原创内容。
+
+- **建水双龙桥（十七孔桥）** (`assets/images/shuanglong.jpg`) — Anja Disseldorp · https://commons.wikimedia.org/wiki/File:China_district_Jianshui_-_Shuanglong_Qiao_-_Twin_dragon_bridge.jpg · CC BY 2.0 · 2006-09-07
+- **建水团山民居（传统村落）** (`assets/images/tuanshan.jpg`) — 瑞丽江的河水 · https://commons.wikimedia.org/wiki/File:%E5%9B%A2%E5%B1%B1%E6%9D%91_-_%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E6%9D%91%E8%90%BD%E6%A0%87%E5%BF%97_-_2025-05-04.jpg · CC BY-SA 4.0 · 2025-05-04
+- **建水文庙** (`assets/images/wenmiao.jpg`) — Vmenkov · https://commons.wikimedia.org/wiki/File:Jianshui_Confucian_Temple_-_P1360937.JPG · CC BY-SA 3.0 · 2016-12-19
+- **昆明捞渔河国家湿地公园** (`assets/images/laoyuhe.jpg`) — Kmahyyg · https://commons.wikimedia.org/wiki/File:L.Y._River_Wetland_Park_Scenery_1.jpg · CC BY-SA 3.0 · 2018-07-05
+- **昆明斗南花卉市场** (`assets/images/dounan.jpg`) — 瑞丽江的河水 · https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E6%96%97%E5%8D%97%E8%8A%B1%E5%8D%89%E5%B8%82%E5%9C%BA01.jpg · CC BY-SA 4.0 · 2018-07-05
