@@ -386,15 +386,8 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
   .footer-grid{grid-template-columns:minmax(0,1fr)!important;gap:12px}
 }
 @media(max-width:360px){.family-nums{grid-template-columns:minmax(0,1fr)!important}}
-@keyframes bgmSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.bgm-float{position:fixed;right:18px;bottom:calc(74px + env(safe-area-inset-bottom,0px));height:42px;padding:0 14px;border-radius:999px;display:inline-flex;align-items:center;gap:7px;border:1.5px solid rgba(15,76,92,.28);background:rgba(255,253,249,.94);backdrop-filter:blur(12px);color:var(--deep);font:inherit;font-size:12px;font-weight:650;box-shadow:0 8px 22px rgba(8,36,46,.16);cursor:pointer;z-index:41;transition:transform .2s,box-shadow .2s,border-color .2s}
-.bgm-float:hover{transform:translateY(-2px);border-color:var(--clay);box-shadow:0 12px 26px rgba(8,36,46,.22)}
-.bgm-disc{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--deep),var(--lake));color:#f4cb7e;font-size:12px;line-height:1}
-.bgm-float.is-playing .bgm-disc,.mobile-bgm-btn.is-playing .bgm-disc{animation:bgmSpin 4.5s linear infinite}
 .mobile-top-actions{display:flex;align-items:center;gap:6px;flex:none}
 .mobile-top-link{display:inline-flex;align-items:center;gap:3px;height:30px;padding:0 10px;border-radius:999px;background:var(--clay);color:#fffdf9!important;font-size:11px;font-weight:650;text-decoration:none;white-space:nowrap}
-.mobile-bgm-btn{display:inline-flex;align-items:center;gap:4px;min-height:30px!important;height:30px;padding:0 9px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--deep);font:inherit;font-size:11px;font-weight:650;cursor:pointer;white-space:nowrap}
-.mobile-bgm-btn .bgm-disc{width:18px;height:18px;font-size:10px}
 /* Embedded 9-Day Watercolor Travel Journal Section */
 .journal-chapter{background-color:#faf4e8;background-image:radial-gradient(rgba(15,76,92,.085) 1px,transparent 1px);background-size:20px 20px}
 .journal-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 18px;flex-wrap:wrap}
@@ -444,7 +437,6 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
 .journal-chapter[data-jmode="single"] .j-swipe-hint{display:block}
 @media(max-width:960px){.journal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:768px){
-  .bgm-float{display:none!important}
   .journal-toolbar{position:sticky;top:46px;z-index:22;background:rgba(250,244,232,.95);backdrop-filter:blur(12px);margin:0 -14px 14px;padding:8px 14px;border-bottom:1px solid var(--line);flex-wrap:nowrap}
   .journal-grid{grid-template-columns:minmax(0,1fr);gap:16px}
 }
@@ -453,7 +445,7 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
   [data-tab-panel]{display:block!important}
 }
 @media print{
-  .mobile-topbar,.mobile-tabbar,.mobile-subpills,.mobile-day-pager,.bgm-float{display:none!important}
+  .mobile-topbar,.mobile-tabbar,.mobile-subpills,.mobile-day-pager{display:none!important}
   [data-tab-panel]{display:block!important}
   .journey-day{display:block!important}
   .journey-day > summary.day-summary{display:grid!important}
@@ -462,7 +454,7 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
 </style><meta name="description" content="2月5日晚武汉出发、2月12日返程，8天7晚正向云南亲子自驾：初一滇池观鸥、抚仙湖两晚、建水两晚、弥勒两晚，含路线、美食、手帐与预算。"><meta name="theme-color" content="#0f4c5c">
 </head><body data-mobile-view="home">
 <header class="cover-hero" id="top" data-tab-panel="home"><img src="./assets/images/lake-south.jpg" alt="抚仙湖南岸 · 开阔湖面" width="1600" height="1067" loading="eager" decoding="async" class="cover-image" fetchpriority="high"><div class="cover-shade"></div><div class="wrap cover-top"><a class="brand" href="#top"><svg viewbox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="12" r="5" stroke="currentColor"></circle><path d="M3 24Q10 18 18 24T33 24M3 30Q10 24 18 30T33 30M7 12H3M33 12H29M18 2V0" stroke="currentColor"></path></svg><span>THE YUNNAN JOURNAL</span></a><span class="cover-issue">三家人的春节旅行 / VOL. 2027</span></div><div class="cover-story"><div class="wrap"><p class="eyebrow">WUHAN → KUNMING / 05—12 FEBRUARY</p><h1>年夜饭留在武汉，<br>初一去云南<br class="cover-mobile-break"><em>晒太阳。</em></h1><p class="cover-description">三家人自驾滇东南：初一滇池喂海鸥，抚仙湖、建水、弥勒各住两晚。<br>不赶景点、留足午休，大人小孩都玩得踏实。</p><div class="cover-actions"><a class="primary" href="#overview">3分钟先看重点 <span>↗</span></a><a href="#itineraries">翻开八天路书 <span>→</span></a><a href="#journal">八天手帐画册 <span>✎</span></a></div></div></div><div class="wrap cover-bottom"><div class="place">云南 · 滇东南环线<br><span style="opacity:.75;font-size:10px;letter-spacing:.5px">滇池观鸥 / 抚仙湖 / 建水 / 弥勒 / 昆明返汉</span></div><div class="cover-credit"><figcaption><span class="gallery-title">抚仙湖南岸 · 开阔湖面</span>N509FZ · <a href="https://commons.wikimedia.org/wiki/File:Fuxian_Lake_from_the_south_(20200121141149).jpg">原图与来源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · 2020-01-21摄</figcaption></div></div></header><div class="fact-ribbon" data-tab-panel="home"><div class="wrap"><div><b>02.05—02.12</b><span>2027年春节 · 8天7晚</span></div><div><b>6大人 · 4小孩</b><span>3、5、6、7岁 · 三个家庭</span></div><div><b>3辆车 · 一起走</b><span>初一观鸥 · 三站各连住两晚</span></div><div><b>¥400—500</b><span>每家庭每晚住宿目标 · 未锁价</span></div></div></div>
-<nav class="nav" aria-label="页面目录"><div class="wrap"><a href="#top" class="nav-brand">YUNNAN / 27</a><a href="#overview">3分钟速览</a><a href="#maps">路线与路书</a><a href="#journal" style="color:var(--clay);font-weight:700">✎ 手帐画册</a><a href="#plan-core">航班与预算</a><a href="#lake">湖边与美食</a><a href="#prep">穿衣与清单</a><a href="#photos">明信片与附录</a></div><div class="nav-progress" id="navProgress" aria-hidden="true"></div></nav><div class="mobile-topbar" id="mobileTopbar" aria-label="手机端顶部栏"><a href="#top" class="mobile-top-brand" data-mobile-home="1">YUNNAN / 27</a><span class="mobile-top-title" id="mobileTabTitle">路线概览</span><div class="mobile-top-actions"><button type="button" class="mobile-bgm-btn" data-bgm-toggle aria-label="切换背景音乐" aria-pressed="false"><span class="bgm-disc" aria-hidden="true">♪</span><span data-bgm-label>音乐</span></button></div><div class="nav-progress" id="mobileNavProgress" aria-hidden="true"></div></div>
+<nav class="nav" aria-label="页面目录"><div class="wrap"><a href="#top" class="nav-brand">YUNNAN / 27</a><a href="#overview">3分钟速览</a><a href="#maps">路线与路书</a><a href="#journal" style="color:var(--clay);font-weight:700">✎ 手帐画册</a><a href="#plan-core">航班与预算</a><a href="#lake">湖边与美食</a><a href="#prep">穿衣与清单</a><a href="#photos">明信片与附录</a></div><div class="nav-progress" id="navProgress" aria-hidden="true"></div></nav><div class="mobile-topbar" id="mobileTopbar" aria-label="手机端顶部栏"><a href="#top" class="mobile-top-brand" data-mobile-home="1">YUNNAN / 27</a><span class="mobile-top-title" id="mobileTabTitle">路线概览</span><div class="nav-progress" id="mobileNavProgress" aria-hidden="true"></div></div>
 <main class="main">
 <section class="chapter" id="overview" data-tab-panel="home"><div class="wrap">
 <div class="journey-intro"><div class="intro-copy"><p class="eyebrow">01 / AT A GLANCE FOR THREE FAMILIES</p><h2>先把 8 天大框架<br>看清楚。</h2><p>这次咱们初一上午取完车，先顺路去滇池喂红嘴鸥，再去抚仙湖、建水、弥勒各连住两晚。初七直接从弥勒开回昆明机场飞武汉，省得最后一天再回昆明折腾行李，初八在家还能踏实歇一天。</p><p style="margin-top:13px">下面先看 8 天速览卡和两套单户预算，几分钟就能心里有底；每天具体怎么走、吃哪家，直接点卡片往下看就行。</p><p class="intro-sign">三家人一起过个暖和年。</p></div><div class="story-mosaic"><figure class=""><button type="button" class="photo-button" data-photo="lake-dec1" aria-label="放大照片：抚仙湖 · 十二月的湖岸草色"><img src="./assets/images/lake-dec1.jpg" alt="抚仙湖 · 十二月的湖岸草色" width="1600" height="1200" loading="lazy" decoding="async"></button><figcaption><span class="gallery-title">湖边，连住两晚</span>Yumeto · <a href="https://commons.wikimedia.org/wiki/File:20251216_Fuxian_Hu_(140330).jpg">原图与来源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · 2025-12-16摄</figcaption></figure><figure class=""><button type="button" class="photo-button" data-photo="dongfeng-lakeside" aria-label="放大照片：东风韵 · 红砖群像"><img src="./assets/images/dongfeng-lakeside.jpg" alt="东风韵 · 红砖群像" width="900" height="1200" loading="lazy" decoding="async"></button><figcaption><span class="gallery-title">走进红砖秘境</span>Ping an Chang · <a href="https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%96%B9%E9%9F%BB%E7%89%B9%E8%89%B2%E5%B0%8F%E9%8E%AE_20191224155438_02.jpg">原图与来源</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · 2019-12-19摄</figcaption></figure><figure class=""><button type="button" class="photo-button" data-photo="wenmiao" aria-label="放大照片：建水文庙"><img src="./assets/images/wenmiao.jpg" alt="建水文庙" width="1440" height="1080" loading="lazy" decoding="async"></button><figcaption><span class="gallery-title">古城，慢慢逛</span>Vmenkov · <a href="https://commons.wikimedia.org/wiki/File:Jianshui_Confucian_Temple_-_P1360937.JPG">原图与来源</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> · 2016-12-19摄</figcaption></figure></div></div>
@@ -849,8 +841,6 @@ footer .footer-note,footer .footer-top{color:#d7e7ea!important}
     <span>吃玩清单</span>
   </button>
 </nav>
-<audio id="bgmAudio" src="./assets/audio/yunnan-bgm.m4a" loop preload="auto" playsinline></audio>
-<button type="button" class="bgm-float" id="bgmFloatBtn" data-bgm-toggle aria-label="切换背景音乐" aria-pressed="false"><span class="bgm-disc" aria-hidden="true">♪</span><span data-bgm-label>云南慢时光</span></button>
 <button type="button" class="back-top-float" id="backTopBtn" aria-label="一键返回顶部"><span aria-hidden="true">↑</span><span>顶部</span></button>
 <dialog id="viewer" class="lightbox" aria-labelledby="viewerTitle">
   <div class="viewer-top">
@@ -1452,71 +1442,6 @@ function requestScrollTick(){
 }
 window.addEventListener('scroll',requestScrollTick,{passive:true});
 onScrollFrame();
-
-/* Background Music Controller (autoplay + mobile first-gesture unlock + mute memory) */
-(function initBgm(){
-  const audio=document.getElementById('bgmAudio');
-  const toggles=[...document.querySelectorAll('[data-bgm-toggle]')];
-  if(!audio||!toggles.length)return;
-  const BGM_MUTE_KEY='yunnan2027_bgm_muted';
-  let userMuted=false;
-  try{userMuted=sessionStorage.getItem(BGM_MUTE_KEY)==='1';}catch(_){}
-  let fadeTimer=null;
-  function syncUI(playing){
-    toggles.forEach(btn=>{
-      btn.classList.toggle('is-playing',playing);
-      btn.setAttribute('aria-pressed',String(playing));
-      const lbl=btn.querySelector('[data-bgm-label]');
-      if(lbl)lbl.textContent=btn.classList.contains('mobile-bgm-btn')?(playing?'静音':'音乐'):(playing?'云南慢时光 · 播放中':'开启背景音乐');
-    });
-  }
-  function fadeIn(){
-    clearInterval(fadeTimer);
-    audio.volume=0.04;
-    let v=0.04;
-    fadeTimer=setInterval(()=>{
-      v=Math.min(0.36,v+0.04);
-      audio.volume=v;
-      if(v>=0.36)clearInterval(fadeTimer);
-    },120);
-  }
-  function tryPlay(silentFail=true){
-    if(userMuted)return Promise.resolve(false);
-    const p=audio.play();
-    if(p&&typeof p.then==='function'){
-      return p.then(()=>{fadeIn();syncUI(true);return true;}).catch(()=>{syncUI(false);if(!silentFail)showToast('请再次轻触开启背景音乐');return false;});
-    }
-    fadeIn();syncUI(true);return Promise.resolve(true);
-  }
-  function unlockOnce(e){
-    if(userMuted||e.target?.closest?.('[data-bgm-toggle]'))return;
-    tryPlay(true).then(ok=>{if(ok)detachUnlock();});
-  }
-  function detachUnlock(){
-    ['pointerdown','touchstart','click','keydown'].forEach(ev=>document.removeEventListener(ev,unlockOnce,true));
-  }
-  if(!userMuted){
-    tryPlay(true).then(ok=>{
-      if(!ok)['pointerdown','touchstart','click','keydown'].forEach(ev=>document.addEventListener(ev,unlockOnce,{capture:true,passive:true}));
-    });
-    document.addEventListener('WeixinJSBridgeReady',()=>{if(!userMuted)tryPlay(true);},false);
-  }
-  toggles.forEach(btn=>btn.addEventListener('click',e=>{
-    e.stopPropagation();
-    if(audio.paused){
-      userMuted=false;try{sessionStorage.removeItem(BGM_MUTE_KEY);}catch(_){}
-      detachUnlock();
-      tryPlay(false);
-    }else{
-      userMuted=true;try{sessionStorage.setItem(BGM_MUTE_KEY,'1');}catch(_){}
-      clearInterval(fadeTimer);
-      audio.pause();
-      syncUI(false);
-    }
-  }));
-  audio.addEventListener('play',()=>syncUI(true));
-  audio.addEventListener('pause',()=>syncUI(false));
-})();
 
 /* Embedded 9-Day Journal Flipbook Controller */
 (function initJournal(){
